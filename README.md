@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Terraform Project README
 
 This README provides Terraform-specific documentation for the AWS Session Manager and S3 gateway endpoint project. 
@@ -85,3 +86,6 @@ The AWS CLI command output and additional troubleshooting notes are retained in 
 ```bash
 terraform destroy
 ```
+=======
+# aws-ssm-without-vpc-endpoint
+>>>>>>> a814c616c1bcc62fc4f8007a3986f5b99d3bdbe4
